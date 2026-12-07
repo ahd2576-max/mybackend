@@ -5528,7 +5528,7 @@ wheels = [
 [[package]]
 name = "workspace1"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "aiofiles" },
     { name = "beautifulsoup4" },
